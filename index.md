@@ -9,11 +9,10 @@ socials:
 skills: [Rust, WASI, WIT, PostgreSQL, Linux, NixOS, Python, Django, Docker, R, Fortran, C++, OpenCV, RFC Review, IT Consulting, Protocol Implementation, Android Development]
 ---
 
-# Vivian Lazaras
-
+![Vivian Profile Photo](https://avatars.githubusercontent.com/u/209003484?u=e7c82ce635df1aed949ae20fee6e141aac0c0952&v=4&size=64)
 Systems engineer, open-source developer, and MS student in Data Analytics & Computational Social Science (DACSS) at UMass Amherst. I build self-hosted fabrication infrastructure, community networking tools, and plain-English resources for public-interest technology.
 
-[GitHub](https://github.com/vivianlazaras) · [CV / About](./about.md) · [Email](mailto:your-email@example.com)
+[GitHub](https://github.com/vivianlazaras) · [CV / About](./about.md) · [Email](mailto:admin@makerlibrary.org)
 
 ### Research & Data Exploration
 * **[Passive Engagement Indicators (Design Retrospective)](./research/passive-engagement.md)** — Reframed theoretical proposal and measurement critique from my undergraduate honors thesis (no data collected; explores how we model attention ethically).
