@@ -32,7 +32,7 @@ Systems engineer, open-source developer, and MS student in Data Analytics & Comp
 ### Writing & Policy Notes
 * **[ID Verification: Reading Notes & Policy Framing](./writing/id-verification.md)** — Ongoing synthesis of identity verification trade-offs, privacy risks, and digital equity.
 
-* **[Data Privacy & Open Infrastructure Essays](read.qrespite.org/tech-for-all)** — Plain-English guides on tracking, cookies, and secure-by-design software.
+* **[Data Privacy & Open Infrastructure Essays](https://read.qrespite.org/tech-for-all)** — Plain-English guides on tracking, cookies, and secure-by-design software.
 
 ### Open Source Contributions
 * **[Retina HTTPS Integration](https://github.com/vivianlazaras/retina)
