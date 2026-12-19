@@ -10,6 +10,8 @@ skills: [Rust, WASI, WIT, PostgreSQL, Linux, NixOS, Python, Django, Docker, R, F
 ---
 
 ![Vivian Profile Photo](https://avatars.githubusercontent.com/u/209003484?u=e7c82ce635df1aed949ae20fee6e141aac0c0952&v=4&size=64)
+
+
 Systems engineer, open-source developer, and MS student in Data Analytics & Computational Social Science (DACSS) at UMass Amherst. I build self-hosted fabrication infrastructure, community networking tools, and plain-English resources for public-interest technology.
 
 [GitHub](https://github.com/vivianlazaras) · [CV / About](./about.md) · [Email](mailto:admin@makerlibrary.org)
