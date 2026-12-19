@@ -1,0 +1,6 @@
+title: Vivian Lazaras
+description: Who I am as a software engineer, digital navigator, and researcher
+remote_theme: pages-themes/primer@v0.6.0
+plugins:
+  - jekyll-remote-theme
+markdown: kramdown

@@ -21,7 +21,7 @@ Systems engineer, open-source developer, and MS student in Data Analytics & Comp
 * **[FDA Orange Book × PubChem Link Database *(Archived Concept)*](./research/orange-book-pubchem.md)** — Retrospective on mapping brand-name drugs to PubChem bioassays *(source code lost; documented from design notes and schema memory)*.
 
 ### Systems & Open-Source Engineering
-* **[OpenFAB](./projects/openfab.md)** — Open-source, self-hosted API server, CLI, and native client for standardizing 3D print farm and fabrication equipment management (Rust (rocket), Wasmtime, Slint).
+* **[OpenFAB](https://makerlibrary.github.io/openfab-docs)** — Open-source, self-hosted API server, CLI, and native client for standardizing 3D print farm and fabrication equipment management (Rust (rocket), Wasmtime, Slint).
 
 ### Public-Interest Tech & Civic Work
 * **[LaunchSpace Orange](./civic/launchspace.md)** — Electronics/AV stewardship, IT/SSO governance proposals, and introductory hardware workshops.
