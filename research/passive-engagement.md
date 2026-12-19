@@ -27,4 +27,4 @@ Standard ethics review assumes centralized collection and group de-identificatio
 ## Archive & Links
 
 * **Repository record:** *(Link to PDXScholar entry if desired; note that it is published under a former name. )*
-* **Site Index:** [Back to portfolio home](../README.md)
+* **Site Index:** [Back to portfolio home](../index.md)

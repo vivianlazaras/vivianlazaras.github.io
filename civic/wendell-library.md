@@ -22,4 +22,4 @@ Working directly with non-technical patrons is a constant reality check for syst
 
 ---
 
-[Back to portfolio home](../README.md)
+[Back to portfolio home](../index.md)

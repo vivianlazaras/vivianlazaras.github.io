@@ -42,4 +42,4 @@ It originally motivated [`wrappedviz`](https://crates.io/crates/wrappedviz) to e
 
 * **Source Repository:** *(https://github.com/vivianlazras/orangebook)*
 * **Graph Visualizer:** [`wrappedviz` on crates.io](https://crates.io/crates/wrappedviz)
-* **Site Index:** [Back to portfolio home](../README.md)
+* **Site Index:** [Back to portfolio home](../index.md)

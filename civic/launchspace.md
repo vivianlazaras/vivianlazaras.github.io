@@ -23,4 +23,4 @@ Community makerspaces face the same operational challenges as commercial labs—
 
 ---
 
-[Back to portfolio home](../README.md)
+[Back to portfolio home](../index.md)
